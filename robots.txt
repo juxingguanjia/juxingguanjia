@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /_next/
+Sitemap: https://juxingguanjia.cn/sitemap.xml
